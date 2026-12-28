@@ -1,0 +1,25 @@
+# Site settings for the CS 499 ePortfolio, served by GitHub Pages at https://goudymt.github.io
+title: Max Goudy - ePortfolio
+description: CS 499 Computer Science Capstone ePortfolio, Southern New Hampshire University
+url: "https://goudymt.github.io"
+baseurl: ""
+
+# Just the Docs is not a GitHub built-in theme, so it loads as a remote theme.
+# Pinned to a release tag so an upstream change cannot alter the site without a commit here.
+remote_theme: just-the-docs/just-the-docs@v0.10.1
+plugins:
+  - jekyll-remote-theme
+
+search_enabled: true
+
+aux_links:
+  "GitHub repository":
+    - "https://github.com/GoudyMT/GoudyMT.github.io"
+  "LinkedIn":
+    - "https://www.linkedin.com/in/goudymt"
+aux_links_new_tab: true
+
+# Only the site pages and artifacts are published; local notes never reach git.
+exclude:
+  - Gemfile
+  - Gemfile.lock
