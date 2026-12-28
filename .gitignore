@@ -1,0 +1,5 @@
+# Local preview build output and gem state; GitHub Pages builds the site itself.
+_site/
+.jekyll-cache/
+.bundle/
+Gemfile.lock

@@ -5,7 +5,7 @@ url: "https://goudymt.github.io"
 baseurl: ""
 
 # Just the Docs is not a GitHub built-in theme, so it loads as a remote theme.
-# Pinned to a release tag so an upstream change cannot alter the site without a commit here.
+# Pinned to a release tag, so the theme changes only when this line does (unless upstream moves the tag itself).
 remote_theme: just-the-docs/just-the-docs@v0.10.1
 plugins:
   - jekyll-remote-theme
@@ -19,7 +19,7 @@ aux_links:
     - "https://www.linkedin.com/in/goudymt"
 aux_links_new_tab: true
 
-# Only the site pages and artifacts are published; local notes never reach git.
+# Jekyll publishes every committed file; the preview-only gem files are kept off the site.
 exclude:
   - Gemfile
   - Gemfile.lock

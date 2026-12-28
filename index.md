@@ -6,7 +6,7 @@ permalink: /
 
 # Max Goudy
 
-AI Solutions Implementation Specialist - B.S. Computer Science, Southern New Hampshire University (2027)
+AI Solutions Implementation Specialist - B.S. Computer Science, Southern New Hampshire University (expected April 2027)
 {: .fs-5 .fw-300 }
 
 I am completing my B.S. in Computer Science at Southern New Hampshire University and work as an AI Solutions Implementation Specialist at Loftware. As a U.S. Navy Electronics Technician, I learned to troubleshoot complex systems: find the fault, correct it, and improve the system for the people who depend on it. This ePortfolio applies that discipline to artifacts from my coursework, each enhanced to demonstrate the program's five course outcomes.
